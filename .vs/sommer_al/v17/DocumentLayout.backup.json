@@ -1,0 +1,181 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u041C\u043E\u0434\\pr6\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9AC482A5-EEB2-45F5-80C5-29CE17A07BC6}|sommer_al\\sommer_al.csproj|G:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u041C\u043E\u0434\\pr6\\sommer_al\\pages\\autho.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AC482A5-EEB2-45F5-80C5-29CE17A07BC6}|sommer_al\\sommer_al.csproj|solutionrelative:sommer_al\\pages\\autho.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AC482A5-EEB2-45F5-80C5-29CE17A07BC6}|sommer_al\\sommer_al.csproj|G:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u041C\u043E\u0434\\pr6\\sommer_al\\pages\\autho.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9AC482A5-EEB2-45F5-80C5-29CE17A07BC6}|sommer_al\\sommer_al.csproj|solutionrelative:sommer_al\\pages\\autho.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AC482A5-EEB2-45F5-80C5-29CE17A07BC6}|sommer_al\\sommer_al.csproj|g:\\\u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u043E\u0434\\pr6\\sommer_al\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AC482A5-EEB2-45F5-80C5-29CE17A07BC6}|sommer_al\\sommer_al.csproj|solutionrelative:sommer_al\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AC482A5-EEB2-45F5-80C5-29CE17A07BC6}|sommer_al\\sommer_al.csproj|G:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u041C\u043E\u0434\\pr6\\sommer_al\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9AC482A5-EEB2-45F5-80C5-29CE17A07BC6}|sommer_al\\sommer_al.csproj|solutionrelative:sommer_al\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AC482A5-EEB2-45F5-80C5-29CE17A07BC6}|sommer_al\\sommer_al.csproj|G:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u041C\u043E\u0434\\pr6\\sommer_al\\pages\\employee.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AC482A5-EEB2-45F5-80C5-29CE17A07BC6}|sommer_al\\sommer_al.csproj|solutionrelative:sommer_al\\pages\\employee.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AC482A5-EEB2-45F5-80C5-29CE17A07BC6}|sommer_al\\sommer_al.csproj|G:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u041C\u043E\u0434\\pr6\\sommer_al\\pages\\employee.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9AC482A5-EEB2-45F5-80C5-29CE17A07BC6}|sommer_al\\sommer_al.csproj|solutionrelative:sommer_al\\pages\\employee.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AC482A5-EEB2-45F5-80C5-29CE17A07BC6}|sommer_al\\sommer_al.csproj|G:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u041C\u043E\u0434\\pr6\\sommer_al\\services\\captchagenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AC482A5-EEB2-45F5-80C5-29CE17A07BC6}|sommer_al\\sommer_al.csproj|solutionrelative:sommer_al\\services\\captchagenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AC482A5-EEB2-45F5-80C5-29CE17A07BC6}|sommer_al\\sommer_al.csproj|G:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u041C\u043E\u0434\\pr6\\sommer_al\\services\\hash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AC482A5-EEB2-45F5-80C5-29CE17A07BC6}|sommer_al\\sommer_al.csproj|solutionrelative:sommer_al\\services\\hash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AC482A5-EEB2-45F5-80C5-29CE17A07BC6}|sommer_al\\sommer_al.csproj|G:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u041C\u043E\u0434\\pr6\\sommer_al\\pages\\client.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9AC482A5-EEB2-45F5-80C5-29CE17A07BC6}|sommer_al\\sommer_al.csproj|solutionrelative:sommer_al\\pages\\client.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AC482A5-EEB2-45F5-80C5-29CE17A07BC6}|sommer_al\\sommer_al.csproj|G:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u041C\u043E\u0434\\pr6\\sommer_al\\pages\\client.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AC482A5-EEB2-45F5-80C5-29CE17A07BC6}|sommer_al\\sommer_al.csproj|solutionrelative:sommer_al\\pages\\client.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "G:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u041C\u043E\u0434\\pr6\\sommer_al\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "sommer_al\\MainWindow.xaml.cs",
+              "ToolTip": "G:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u041C\u043E\u0434\\pr6\\sommer_al\\MainWindow.xaml.cs",
+              "RelativeToolTip": "sommer_al\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB8AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T05:25:49.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "G:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u041C\u043E\u0434\\pr6\\sommer_al\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "sommer_al\\MainWindow.xaml",
+              "ToolTip": "G:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u041C\u043E\u0434\\pr6\\sommer_al\\MainWindow.xaml",
+              "RelativeToolTip": "sommer_al\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-05T05:25:30.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Employee.xaml.cs",
+              "DocumentMoniker": "G:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u041C\u043E\u0434\\pr6\\sommer_al\\Pages\\Employee.xaml.cs",
+              "RelativeDocumentMoniker": "sommer_al\\Pages\\Employee.xaml.cs",
+              "ToolTip": "G:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u041C\u043E\u0434\\pr6\\sommer_al\\Pages\\Employee.xaml.cs",
+              "RelativeToolTip": "sommer_al\\Pages\\Employee.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T05:25:02.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Employee.xaml",
+              "DocumentMoniker": "G:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u041C\u043E\u0434\\pr6\\sommer_al\\Pages\\Employee.xaml",
+              "RelativeDocumentMoniker": "sommer_al\\Pages\\Employee.xaml",
+              "ToolTip": "G:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u041C\u043E\u0434\\pr6\\sommer_al\\Pages\\Employee.xaml",
+              "RelativeToolTip": "sommer_al\\Pages\\Employee.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-05T05:25:01.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Client.xaml.cs",
+              "DocumentMoniker": "G:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u041C\u043E\u0434\\pr6\\sommer_al\\Pages\\Client.xaml.cs",
+              "RelativeDocumentMoniker": "sommer_al\\Pages\\Client.xaml.cs",
+              "ToolTip": "G:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u041C\u043E\u0434\\pr6\\sommer_al\\Pages\\Client.xaml.cs",
+              "RelativeToolTip": "sommer_al\\Pages\\Client.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T05:24:59.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Client.xaml",
+              "DocumentMoniker": "G:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u041C\u043E\u0434\\pr6\\sommer_al\\Pages\\Client.xaml",
+              "RelativeDocumentMoniker": "sommer_al\\Pages\\Client.xaml",
+              "ToolTip": "G:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u041C\u043E\u0434\\pr6\\sommer_al\\Pages\\Client.xaml",
+              "RelativeToolTip": "sommer_al\\Pages\\Client.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-05T05:24:51.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Autho.xaml.cs",
+              "DocumentMoniker": "G:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u041C\u043E\u0434\\pr6\\sommer_al\\Pages\\Autho.xaml.cs",
+              "RelativeDocumentMoniker": "sommer_al\\Pages\\Autho.xaml.cs",
+              "ToolTip": "G:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u041C\u043E\u0434\\pr6\\sommer_al\\Pages\\Autho.xaml.cs",
+              "RelativeToolTip": "sommer_al\\Pages\\Autho.xaml.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAgwEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T05:24:50.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Autho.xaml",
+              "DocumentMoniker": "G:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u041C\u043E\u0434\\pr6\\sommer_al\\Pages\\Autho.xaml",
+              "RelativeDocumentMoniker": "sommer_al\\Pages\\Autho.xaml",
+              "ToolTip": "G:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u041C\u043E\u0434\\pr6\\sommer_al\\Pages\\Autho.xaml",
+              "RelativeToolTip": "sommer_al\\Pages\\Autho.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-05T05:24:44.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Hash.cs",
+              "DocumentMoniker": "G:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u041C\u043E\u0434\\pr6\\sommer_al\\Services\\Hash.cs",
+              "RelativeDocumentMoniker": "sommer_al\\Services\\Hash.cs",
+              "ToolTip": "G:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u041C\u043E\u0434\\pr6\\sommer_al\\Services\\Hash.cs",
+              "RelativeToolTip": "sommer_al\\Services\\Hash.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T05:23:27.101Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CaptchaGenerator.cs",
+              "DocumentMoniker": "G:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u041C\u043E\u0434\\pr6\\sommer_al\\Services\\CaptchaGenerator.cs",
+              "RelativeDocumentMoniker": "sommer_al\\Services\\CaptchaGenerator.cs",
+              "ToolTip": "G:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u041C\u043E\u0434\\pr6\\sommer_al\\Services\\CaptchaGenerator.cs",
+              "RelativeToolTip": "sommer_al\\Services\\CaptchaGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T05:23:26.039Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
