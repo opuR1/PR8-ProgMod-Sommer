@@ -113,6 +113,14 @@ namespace sommer_al.Pages
 
             var user = db.Users.Where(x => x.Email == login && x.Password == HashedPassword && RoleType == x.RoleID).FirstOrDefault();
 
+            if (isEmployee && !TimeServices.isWorkHours())
+            {
+                MessageBox.Show("Доступ запрещен! Рабочее время с 10:00 до 19:00");
+                failedAttempts++;
+                CheckFailedAttempts();
+                return;
+            }
+
             if (click == 1)
             {
                 if (user != null)
